@@ -48,7 +48,6 @@ namespace RedRunner.EditorTools
             PlayerSettings.companyName = CompanyName;
             PlayerSettings.productName = AppName;
             PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.Standalone, "com.etahelix.etahelix");
-            PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.WSA, PackageName);
             PlayerSettings.WSA.packageName = "EtaHelix";
         }
 
